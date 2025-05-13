@@ -4,7 +4,7 @@
 
 [Problem Statement](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Problem-Statement)
 
-[Bill of Materials (BOM)](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Bill-of-Materials-(BOM)
+[Bill of Materials](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Bill-of-Materials-(BOM))
 
 [Circuit & CAD Files](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Circuit-&-CAD-Files)
 
