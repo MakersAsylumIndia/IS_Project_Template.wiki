@@ -23,9 +23,9 @@ Start by writing a **brief introduction** to your project in the [Project Detail
 
 🔹 Title of your Project  
 🔹 What problem are you solving?  
-🔹 What’s your proposed solution?
-🔹 Any additional details you may wish to add.
-🔹 TLDR; - A short description of you project in 140 characters. 
+🔹 What’s your proposed solution?  
+🔹 Any additional details you may wish to add.  
+🔹 TLDR; - A short description of you project in 140 characters.  
 
 These details help others quickly understand what your project is about.
 
