@@ -3,7 +3,8 @@ Write the name of your project here.
 Example: “Smart Composting System”
 
 ## Problem Statement
-What is the problem you are trying to solve - give a brief description
+Briefly describe the problem you're solving and why it matters.
+Example: “Urban homes lack consistent plant care when owners are away. This system automates watering based on soil moisture levels.”
 
 ## Solution
 How do you plan to solve the problem - give a brief description
