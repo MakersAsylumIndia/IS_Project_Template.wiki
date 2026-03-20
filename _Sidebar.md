@@ -1,5 +1,5 @@
 - [Home](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki)
-- [Project Title](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Project-Title)
+- [Project Details](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Project-Details)
 - [Problem Statement](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Problem-Statement)
 - [Bill of Materials](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Bill-of-Materials-(BOM))
 - [Circuit & CAD Files](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Circuit-&-CAD-Files)
