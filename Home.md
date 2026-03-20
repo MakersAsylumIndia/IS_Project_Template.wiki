@@ -19,33 +19,35 @@ You’ll be using the **GitHub Wiki** to update all your project details in a st
 
 ## 🧠 What to Do First
 
-Start by writing a **brief introduction** to your project right here in this `README.md` file:
+Start by writing a **brief introduction** to your project in the [Project Details Wiki Page](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Project-Details)
 
+🔹 Title of your Project  
 🔹 What problem are you solving?  
 🔹 What’s your proposed solution?
+🔹 Any additional details you may wish to add.
+🔹 TLDR; - A short description of you project in 140 characters. 
 
-Just 2–3 lines are enough. This helps others quickly understand what your project is about.
+These details help others quickly understand what your project is about.
 
-Click on the ✏️ PENCIL icon next to the README title above, and you can edit the README directly from within your browser.
+Click on Project Details in the Side Bar, and then the EDIT button at the top right (next to the green NEW PAGE button). You can make the edits directly from within your browser.
 
 ---
 
 ## 🛠 Where to Document Everything Else
 
-We’ve already created a standard set of [**Wiki pages**](https://github.com/MakersAsylumIndia/Bowl-Buddy/wiki) for your project in this repository — you just need to **update them with your project information**.
+We’ve already created a standard set of **Wiki pages** for your project in this repository — you just need to **update them with your project information**.
 
 Each section is ready with headings like:
 
-- Project Title
-- Problem Statement
-- Bill of Materials (BOM)
-- Solution Overview
-- SDG Goals Associated
-- Circuit & CAD Files
-- Media Gallery
-- License
+* Home
+* Project Details
+* Bill of Materials
+* Circuit & CAD Files
+* SDG Goals Associated
+* Media Gallery
+* License
 
-Please **do not delete the headings** — just replace the placeholder content under each.
+Please **do not delete or change the headings** — just replace the content under each.
 
 ---
 
