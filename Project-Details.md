@@ -9,7 +9,7 @@ Example: “Urban homes lack consistent plant care when owners are away. This sy
 ___
 
 ## Solution
-How do you plan to solve the problem - give a brief description
+Summarize how your project solves the problem using technology/design.
 ___
 
 ## Additional Information
