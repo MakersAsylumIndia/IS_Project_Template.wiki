@@ -2,7 +2,6 @@
 - [Project Details](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Project-Details)
 - [Bill of Materials](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Bill-of-Materials-(BOM))
 - [Circuit & CAD Files](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Circuit-&-CAD-Files)
-- [Solution Overview](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Solution-Overview)
 - [SDG Goals Associated](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/SDG-Goals-Associated)
 - [Media Gallery](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/Media-Gallery)
 - [License](https://github.com/MakersAsylumIndia/IS_Project_Template/wiki/License)
