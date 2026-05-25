@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Project Details]]
-- [[[Bill-of-Materials-(BOM)]]
+- [[Bill-of-Materials-(BOM)]]
 - [[Circuit & CAD Files]]
 - [[SDG Goals Associated]]
 - [[Media Gallery]]
